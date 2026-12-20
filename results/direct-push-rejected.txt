@@ -1,1 +1,10 @@
-bash: xvslen@xvslen:~/Downloads/lab15-review-ci$: No such file or directory
+remote: error: GH013: Repository rule violations found for refs/heads/main.        
+remote: Review all repository rules at https://github.com/Huslenc/gobi-bagsh-lab16/rules?ref=refs%2Fheads%2Fmain        
+remote: 
+remote: - Changes must be made through a pull request.        
+remote: 
+remote: - Required status check "build" is expected.        
+remote: 
+To github.com:Huslenc/gobi-bagsh-lab16.git
+ ! [remote rejected] 9e1ae43f88b968e771d70e4a28ea1ee3c8ce9877 -> main (push declined due to repository rule violations)
+error: failed to push some refs to 'github.com:Huslenc/gobi-bagsh-lab16.git'
